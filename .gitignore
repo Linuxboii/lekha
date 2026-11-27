@@ -1,0 +1,9 @@
+# binaries
+lekha
+lekha.exe
+*.exe
+*.test
+*.out
+dist/
+coverage.txt
+.DS_Store
